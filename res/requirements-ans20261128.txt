@@ -1,0 +1,167 @@
+#_Release 2026-11-28
+#_ansible_core_version:2.22.0
+#
+# removed in 14
+cisco.dnac
+fortinet.fortimanager
+fortinet.fortios
+#
+arista.eos
+# removed in 14
+awx.awx
+azure.azcollection
+check_point.mgmt
+chocolatey.chocolatey
+cisco.aci
+cisco.asa
+cisco.intersight
+cisco.ios
+cisco.iosxr
+cisco.ise
+cisco.meraki
+cisco.mso
+cisco.nso
+cisco.nxos
+cisco.ucs
+# requires ansible < 2.19
+cloud.common
+cloud.terraform
+cloudscale_ch.cloud
+community.aws
+community.ciscosmb
+community.clickhouse
+community.crypto
+# removed in 13
+community.digitalocean
+community.cassandra
+#community.cockroachdb
+community.dns
+community.docker
+community.fortios
+community.google
+community.grafana
+community.hashi_vault
+community.hrobot
+community.kubevirt
+community.libvirt
+# community.library_inventory_filtering_v1
+community.libvirt
+community.mongodb
+community.network
+community.okd
+community.proxmox
+community.proxysql
+community.rabbitmq
+community.routeros
+community.sap_launchpad
+community.sap_libs
+# community.sap_operations
+community.skydive
+community.sops
+community.vmware
+community.windows
+community.yang
+community.zabbix
+containers.podman
+# contains no modules
+# cyberark.conjur
+# removed in 15
+cyberark.pas
+dellemc.enterprise_sonic
+dellemc.openmanage
+dellemc.os10
+dellemc.os6
+dellemc.os9
+dellemc.powerflex
+dellemc.unity
+# new in 14.6
+everpure.flasharray
+# new in 14.6
+everpure.flashblade
+f5networks.f5_modules
+frr.frr
+gluster.gluster
+google.cloud
+grafana.grafana
+graphiant.naas
+hetzner.hcloud
+hitachivantara.vspone_block
+hitachivantara.vspone_object
+hpe.nimble
+# removed in 13
+ibm.qradar
+# removed in 12
+ibm.spectrum_virtualize
+ibm.storage_virtualize
+ieisystem.inmanage
+infinidat.infinibox
+infoblox.nios_modules
+inspur.ispim
+inspur.sm
+# moved to juniper.devive
+# junipernetworks.junos
+juniper.device
+kaytus.ksmanage
+kubevirt.core
+lowlydba.sqlserver
+mellanox.onyx
+microsoft.ad
+microsoft.iis
+middleware_automation.keycloak
+netapp.aws
+netapp.azure
+# removed in 15
+netapp.cloudmanager
+netapp.elementsw
+netapp.ontap
+netapp.storagegrid
+netapp.um_info
+netapp_eseries.santricity
+netbox.netbox
+ngine_io.cloudstack
+ngine_io.exoscale
+ngine_io.vultr
+nttmcp.mcp
+openstack.cloud
+openvswitch.openvswitch
+oracle.oci
+ovirt.ovirt
+paloaltonetworks.panos
+pcg.alpaca_operator
+# purestorage.flasharray # moved to everpure.flasharray, in 15
+# purestorage.flashblade # moved to everpure.flashblade, in 15
+purestorage.fusion
+radware.radware_modules
+ravendb.ravendb
+sap.sap_operations
+sensu.sensu_go
+servicenow.itsm
+servicenow.servicenow
+splunk.es
+t_systems_mms.icinga_director
+t_systems_mms.mongodb_atlas
+telekom_mms.icinga_director
+trendmicro.deepsec
+theforeman.foreman
+vmware.vmware_rest
+vultr.cloud
+vyos.vyos
+wti.remote
+# forced, overwrites potential newer dependencies
+amazon.aws
+# new in 14
+ansible.mariadb
+ansible.mysql
+ansible.netcommon
+ansible.posix
+ansible.utils
+ansible.scm
+ansible.windows
+community.general
+# redirect to ansible.mysql, removed in 17
+# community.mysql
+community.postgresql
+kubernetes.core
+vmware.vmware
+# end
+ansible.builtin
